@@ -7,7 +7,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 # Bring in the uv binary to install dependencies (upstream migrated pip -> uv in v1.2.0)
 COPY --from=ghcr.io/astral-sh/uv:0.11.25 /uv /uvx /usr/local/bin/
 
-ARG XCEL_ITRON2MQTT_SHA=5cefecadfd833587163de8f88fcdc000aedb1d9b
+ARG XCEL_ITRON2MQTT_SHA=25d299a2675b07175a4e3b847a0c2091168793d9
 
 # Copy python source from upstream and install its locked dependencies
 RUN curl -L https://github.com/zaknye/xcel_itron2mqtt/archive/${XCEL_ITRON2MQTT_SHA}.zip -o /tmp/main.zip && \
