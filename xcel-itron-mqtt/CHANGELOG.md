@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.0
+
+- Update [zaknye/xcel_itron2mqtt](https://github.com/zaknye/xcel_itron2mqtt) to [v1.2.0](https://github.com/zaknye/xcel_itron2mqtt/releases/tag/v1.2.0)
+  - Adds support for Itron firmware 3.2.50 and new sensors: VAh/VARh Received/Delivered, TOU 0-3 WH, Max Demand, and Power Factor (overall and per-phase)
+  - Includes the [post-release fix](https://github.com/zaknye/xcel_itron2mqtt/commit/25d299a2675b07175a4e3b847a0c2091168793d9) to retain MQTT discovery messages for `*_timeperiodstart` sensors across Home Assistant or Mosquitto restarts
+- Install upstream Python dependencies with [uv](https://github.com/astral-sh/uv) from its lockfile, matching upstream's pip -> uv migration for reproducible builds
+- Extend generated TLS client cert validity from 3 to 20 years
+
 ## 1.7.1
 
 - Fix OpenSSL install conflicting with libcrypto3 and libssl3
@@ -7,7 +15,6 @@
 ## 1.7.0
 
 - Add optional `loglevel` configuration option to control upstream logging verbosity
-
 
 ## 1.6.0
 
